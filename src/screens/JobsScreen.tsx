@@ -8,6 +8,7 @@ import {
   TextInput,
   Animated,
   Modal,
+  ImageBackground,
 } from 'react-native';
 import {useSelector, useDispatch} from 'react-redux';
 import {RootState} from '../store/store';
@@ -98,9 +99,14 @@ const JobsScreen = ({navigation}: any) => {
   return (
     <View style={styles.container}>
       {/* AI-Powered Header */}
-      <LinearGradient
-        colors={['#667eea', '#764ba2']}
-        style={styles.headerGradient}>
+      <ImageBackground
+        source={{uri: 'https://pbs.twimg.com/media/EcNN7O-UwAAmbgo.jpg'}} // Change to your image
+        style={styles.headerGradient}
+        imageStyle={styles.headerImage}
+        resizeMode="cover">
+        {/* Optional overlay for better text readability */}
+        <View style={styles.headerOverlay} />
+        
         <View style={styles.header}>
           <View style={styles.headerTop}>
             <View>
@@ -153,7 +159,8 @@ const JobsScreen = ({navigation}: any) => {
             </View>
           </View>
         </View>
-      </LinearGradient>
+      </ImageBackground>
+
 
       {/* AI-Based Smart Filters */}
       <View style={styles.filterSection}>
@@ -514,9 +521,19 @@ const styles = StyleSheet.create({
   headerGradient: {
     paddingTop: 50,
   },
+
+  headerImage: {
+  resizeMode: 'cover',
+},
+
+  headerOverlay: {
+    ...StyleSheet.absoluteFillObject,
+    backgroundColor: 'rgba(234, 82, 82, 0.6)', // Semi-transparent overlay
+  },
   header: {
     paddingHorizontal: 20,
     paddingBottom: 20,
+    zIndex: 1
   },
   headerTop: {
     flexDirection: 'row',

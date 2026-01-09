@@ -243,7 +243,7 @@ const JobDetailScreen = ({route, navigation}: any) => {
       <View style={styles.footer}>
         <TouchableOpacity style={styles.applyButton} onPress={handleApply}>
           <LinearGradient
-            colors={['#6C63FF', '#4CAF50']}
+            colors={['#df4f4f', '#FF6B6B']}
             style={styles.gradient}>
             <Text style={styles.applyButtonText}>Apply Now</Text>
           </LinearGradient>

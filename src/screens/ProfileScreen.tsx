@@ -8,6 +8,7 @@ import {
   Alert,
   Modal,
   TextInput,
+  ImageBackground,
 } from 'react-native';
 import {useSelector, useDispatch} from 'react-redux';
 import {RootState} from '../store/store';
@@ -123,7 +124,14 @@ const ProfileScreen = ({navigation}: any) => {
 
   return (
     <ScrollView style={styles.container}>
-      <LinearGradient colors={['#667eea', '#764ba2']} style={styles.header}>
+      <ImageBackground
+        source={{uri: 'https://pbs.twimg.com/media/EcNN7O-UwAAmbgo.jpg'}} // Change to your image
+        style={styles.header}
+        imageStyle={styles.headerImage}
+        resizeMode="cover">
+        {/* Optional overlay for better text readability */}
+        <View style={styles.headerOverlay} />
+        
         <View style={styles.profileCircle}>
           <Text style={styles.profileInitial}>
             {user?.name ? user.name[0].toUpperCase() : 'U'}
@@ -134,7 +142,7 @@ const ProfileScreen = ({navigation}: any) => {
         <View style={styles.targetRole}>
           <Text style={styles.targetRoleText}>{user?.targetRole}</Text>
         </View>
-      </LinearGradient>
+      </ImageBackground>
 
       <View style={styles.content}>
         {/* Stats Card */}
@@ -357,6 +365,14 @@ const styles = StyleSheet.create({
     padding: 30,
     paddingTop: 60,
     alignItems: 'center',
+    overflow: 'hidden',
+  },
+  headerImage: {
+    // No border radius needed
+  },
+  headerOverlay: {
+    ...StyleSheet.absoluteFillObject,
+    backgroundColor: 'rgba(234, 82, 82, 0.6)', // Semi-transparent overlay
   },
   profileCircle: {
     width: 100,
@@ -366,6 +382,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     marginBottom: 15,
+    zIndex: 1,
   },
   profileInitial: {
     fontSize: 40,
@@ -377,17 +394,20 @@ const styles = StyleSheet.create({
     fontWeight: 'bold',
     color: 'white',
     marginBottom: 5,
+    zIndex: 1,
   },
   profileEmail: {
     fontSize: 14,
     color: 'rgba(255,255,255,0.9)',
     marginBottom: 15,
+    zIndex: 1,
   },
   targetRole: {
     backgroundColor: 'rgba(255,255,255,0.2)',
     paddingHorizontal: 16,
     paddingVertical: 8,
     borderRadius: 20,
+    zIndex: 1,
   },
   targetRoleText: {
     color: 'white',

@@ -1,4 +1,3 @@
-
 import React, {useState} from 'react';
 import {
   View,
@@ -11,6 +10,7 @@ import {
   ActivityIndicator,
   Alert,
   ScrollView,
+  ImageBackground,
 } from 'react-native';
 import {LinearGradient} from 'expo-linear-gradient';
 import {MaterialIcons} from '@expo/vector-icons';
@@ -189,9 +189,13 @@ const RegisterScreen = ({navigation}: any) => {
         contentContainerStyle={styles.scrollContainer}
         keyboardShouldPersistTaps="handled">
         {/* Header */}
-        <LinearGradient
-          colors={['#667eea', '#764ba2']}
-          style={styles.header}>
+        <ImageBackground
+          source={{uri: 'https://pbs.twimg.com/media/EcNN7O-UwAAmbgo.jpg'}} // Use URL or require()
+          style={styles.header}
+          imageStyle={styles.headerImage}
+          resizeMode="cover">
+          {/* Optional: Add a semi-transparent overlay for better text readability */}
+          <View style={styles.overlay} />
           <TouchableOpacity
             style={styles.backButton}
             onPress={() => {
@@ -212,7 +216,7 @@ const RegisterScreen = ({navigation}: any) => {
               style={[styles.progressFill, {width: step === 1 ? '50%' : '100%'}]}
             />
           </View>
-        </LinearGradient>
+        </ImageBackground>
 
         <View style={styles.formContainer}>
           {step === 1 ? (
@@ -359,7 +363,7 @@ const RegisterScreen = ({navigation}: any) => {
                 onPress={handleNext}
                 disabled={loading}>
                 <LinearGradient
-                  colors={['#667eea', '#764ba2']}
+                  colors={['#ea6666ff', '#db3838ff']}
                   style={styles.buttonGradient}>
                   <Text style={styles.buttonText}>Next</Text>
                   <MaterialIcons name="arrow-forward" size={20} color="white" />
@@ -450,7 +454,7 @@ const RegisterScreen = ({navigation}: any) => {
                 onPress={handleRegister}
                 disabled={loading}>
                 <LinearGradient
-                  colors={['#667eea', '#764ba2']}
+                  colors={['#ea6666ff', '#db3838ff']}
                   style={styles.buttonGradient}>
                   {loading ? (
                     <ActivityIndicator color="white" size="small" />
@@ -491,6 +495,15 @@ const styles = StyleSheet.create({
   header: {
     padding: 24,
     paddingTop: 60,
+    overflow: 'hidden',
+  },
+  headerImage: {
+    borderBottomLeftRadius: 30,
+    borderBottomRightRadius: 30,
+  },
+  overlay: {
+    ...StyleSheet.absoluteFillObject,
+    backgroundColor: 'rgba(234, 82, 82, 0.6)', // Semi-transparent overlay
     borderBottomLeftRadius: 30,
     borderBottomRightRadius: 30,
   },
@@ -502,23 +515,27 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     marginBottom: 20,
+    zIndex: 1,
   },
   title: {
     fontSize: 32,
     fontWeight: 'bold',
     color: 'white',
     marginBottom: 8,
+    zIndex: 1,
   },
   subtitle: {
     fontSize: 16,
     color: 'rgba(255,255,255,0.9)',
     marginBottom: 16,
+    zIndex: 1,
   },
   progressBar: {
     height: 4,
     backgroundColor: 'rgba(255,255,255,0.3)',
     borderRadius: 2,
     overflow: 'hidden',
+    zIndex: 1,
   },
   progressFill: {
     height: '100%',
@@ -633,4 +650,4 @@ const styles = StyleSheet.create({
   },
 });
 
-export default RegisterScreen;
+export default RegisterScreen

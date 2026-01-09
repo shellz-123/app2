@@ -1,4 +1,3 @@
-
 import React, {useState} from 'react';
 import {
   View,
@@ -11,6 +10,7 @@ import {
   ActivityIndicator,
   Alert,
   ScrollView,
+  ImageBackground,
 } from 'react-native';
 import {LinearGradient} from 'expo-linear-gradient';
 import {MaterialIcons} from '@expo/vector-icons';
@@ -95,15 +95,19 @@ const LoginScreen = ({navigation}: any) => {
       <ScrollView
         contentContainerStyle={styles.scrollContainer}
         keyboardShouldPersistTaps="handled">
-        <LinearGradient
-          colors={['#667eea', '#764ba2']}
-          style={styles.header}>
+        <ImageBackground
+          source={{uri: 'https://pbs.twimg.com/media/EcNN7O-UwAAmbgo.jpg'}} // Use URL or require()
+          style={styles.header}
+          imageStyle={styles.headerImage}
+          resizeMode="cover">
+          {/* Optional: Add a semi-transparent overlay for better text readability */}
+          <View style={styles.overlay} />
           <View style={styles.logoContainer}>
             <MaterialIcons name="school" size={60} color="white" />
           </View>
           <Text style={styles.title}>Welcome Back!</Text>
           <Text style={styles.subtitle}>Log in to continue your learning</Text>
-        </LinearGradient>
+        </ImageBackground>
 
         <View style={styles.formContainer}>
           {/* Email Input */}
@@ -195,7 +199,7 @@ const LoginScreen = ({navigation}: any) => {
             onPress={handleLogin}
             disabled={loading}>
             <LinearGradient
-              colors={['#667eea', '#764ba2']}
+              colors={['#ea6666ff', '#db3838ff']}
               style={styles.loginGradient}>
               {loading ? (
                 <ActivityIndicator color="white" size="small" />
@@ -212,13 +216,7 @@ const LoginScreen = ({navigation}: any) => {
             <View style={styles.dividerLine} />
           </View>
 
-          {/* Demo Account */}
-          <View style={styles.demoContainer}>
-            <MaterialIcons name="info-outline" size={20} color="#667eea" />
-            <Text style={styles.demoText}>
-              Demo: demo@skillforge.com / demo123
-            </Text>
-          </View>
+          
 
           {/* Sign Up Link */}
           <View style={styles.signupContainer}>
@@ -247,6 +245,15 @@ const styles = StyleSheet.create({
     padding: 40,
     paddingTop: 60,
     alignItems: 'center',
+    overflow: 'hidden',
+  },
+  headerImage: {
+    borderBottomLeftRadius: 30,
+    borderBottomRightRadius: 30,
+  },
+  overlay: {
+    ...StyleSheet.absoluteFillObject,
+    backgroundColor: 'rgba(234, 82, 82, 0.6)', // Semi-transparent overlay
     borderBottomLeftRadius: 30,
     borderBottomRightRadius: 30,
   },
@@ -258,16 +265,19 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     marginBottom: 20,
+    zIndex: 1,
   },
   title: {
     fontSize: 32,
     fontWeight: 'bold',
     color: 'white',
     marginBottom: 8,
+    zIndex: 1,
   },
   subtitle: {
     fontSize: 16,
     color: 'rgba(255,255,255,0.9)',
+    zIndex: 1,
   },
   formContainer: {
     padding: 24,

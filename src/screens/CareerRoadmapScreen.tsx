@@ -6,6 +6,7 @@ import {
   ScrollView,
   TouchableOpacity,
   Dimensions,
+  ImageBackground,
 } from 'react-native';
 import {useSelector} from 'react-redux';
 import {RootState} from '../store/store';
@@ -99,9 +100,14 @@ const CareerRoadmapScreen = ({navigation}: any) => {
 
   return (
     <View style={styles.container}>
-      <LinearGradient
-        colors={['#667eea', '#764ba2']}
-        style={styles.header}>
+      <ImageBackground
+        source={{uri: 'https://pbs.twimg.com/media/EcNN7O-UwAAmbgo.jpg'}} // Career/business growth themed background
+        style={styles.header}
+        imageStyle={styles.headerImage}
+        resizeMode="cover">
+        {/* Overlay for better text readability */}
+        <View style={styles.headerOverlay} />
+        
         <TouchableOpacity
           style={styles.backButton}
           onPress={() => navigation.goBack()}>
@@ -127,7 +133,7 @@ const CareerRoadmapScreen = ({navigation}: any) => {
             borderRadius={5}
           />
         </View>
-      </LinearGradient>
+      </ImageBackground>
 
       <ScrollView style={styles.content}>
         <View style={styles.timeline}>
@@ -291,6 +297,14 @@ const styles = StyleSheet.create({
     padding: 20,
     paddingTop: 50,
     paddingBottom: 30,
+    overflow: 'hidden',
+  },
+  headerImage: {
+    // No additional styling needed
+  },
+  headerOverlay: {
+    ...StyleSheet.absoluteFillObject,
+    backgroundColor: 'rgba(234, 82, 82, 0.6)', // Purple overlay matching the original gradient
   },
   backButton: {
     width: 40,
@@ -300,22 +314,26 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     marginBottom: 20,
+    zIndex: 1,
   },
   headerTitle: {
     fontSize: 28,
     fontWeight: 'bold',
     color: 'white',
     marginBottom: 8,
+    zIndex: 1,
   },
   headerSubtitle: {
     fontSize: 16,
     color: 'rgba(255,255,255,0.9)',
     marginBottom: 20,
+    zIndex: 1,
   },
   progressCard: {
     backgroundColor: 'rgba(255,255,255,0.2)',
     borderRadius: 16,
     padding: 20,
+    zIndex: 1,
   },
   progressHeader: {
     flexDirection: 'row',
@@ -536,4 +554,3 @@ const styles = StyleSheet.create({
 });
 
 export default CareerRoadmapScreen;
-

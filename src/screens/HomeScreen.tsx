@@ -6,6 +6,7 @@ import {
   ScrollView,
   TouchableOpacity,
   Dimensions,
+  ImageBackground,
 } from 'react-native';
 import {useSelector} from 'react-redux';
 import {RootState} from '../store/store';
@@ -38,12 +39,15 @@ const HomeScreen = ({navigation}: any) => {
 
   return (
     <ScrollView style={styles.container} showsVerticalScrollIndicator={false}>
-      {/* Enhanced Header with Gradient */}
-      <LinearGradient
-        colors={['#667eea', '#764ba2']}
-        start={{x: 0, y: 0}}
-        end={{x: 1, y: 1}}
-        style={styles.header}>
+      {/* Enhanced Header with Image Background */}
+      <ImageBackground
+        source={{uri: 'https://pbs.twimg.com/media/EcNN7O-UwAAmbgo.jpg'}} // Change to your image
+        style={styles.header}
+        imageStyle={styles.headerImage}
+        resizeMode="cover">
+        {/* Optional overlay for better text readability */}
+        <View style={styles.headerOverlay} />
+        
         <View style={styles.headerContent}>
           <View style={styles.headerLeft}>
             <Text style={styles.greeting}>{getGreeting()},</Text>
@@ -80,7 +84,7 @@ const HomeScreen = ({navigation}: any) => {
             </View>
           </View>
         </View>
-      </LinearGradient>
+      </ImageBackground>
 
       <View style={styles.content}>
         {/* Featured Actions Grid */}
@@ -329,6 +333,15 @@ const styles = StyleSheet.create({
     paddingTop: 50,
     paddingHorizontal: 20,
     paddingBottom: 30,
+    overflow: 'hidden',
+  },
+  headerImage: {
+    borderBottomLeftRadius: 30,
+    borderBottomRightRadius: 30,
+  },
+  headerOverlay: {
+    ...StyleSheet.absoluteFillObject,
+    backgroundColor: 'rgba(234, 82, 82, 0.6)', // Semi-transparent overlay
     borderBottomLeftRadius: 30,
     borderBottomRightRadius: 30,
   },
@@ -337,6 +350,7 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     alignItems: 'flex-start',
     marginBottom: 25,
+    zIndex: 1,
   },
   headerLeft: {
     flex: 1,
@@ -345,12 +359,14 @@ const styles = StyleSheet.create({
     fontSize: 16,
     color: 'rgba(255,255,255,0.9)',
     marginBottom: 4,
+    zIndex: 1,
   },
   userName: {
     fontSize: 28,
     fontWeight: 'bold',
     color: 'white',
     marginBottom: 8,
+    zIndex: 1,
   },
   roleBadge: {
     flexDirection: 'row',
@@ -361,6 +377,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 12,
     paddingVertical: 6,
     borderRadius: 20,
+    zIndex: 1,
   },
   roleText: {
     color: 'white',
@@ -375,6 +392,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     position: 'relative',
+    zIndex: 1,
   },
   notificationDot: {
     position: 'absolute',
@@ -391,6 +409,7 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(255,255,255,0.15)',
     borderRadius: 16,
     padding: 20,
+    zIndex: 1,
   },
   progressRow: {
     flexDirection: 'row',
@@ -667,7 +686,7 @@ const styles = StyleSheet.create({
   emptyStateButton: {
     flexDirection: 'row',
     alignItems: 'center',
-    backgroundColor: '#667eea',
+    backgroundColor: '#db3838ff',
     paddingHorizontal: 24,
     paddingVertical: 12,
     borderRadius: 12,
@@ -681,4 +700,3 @@ const styles = StyleSheet.create({
 });
 
 export default HomeScreen;
-

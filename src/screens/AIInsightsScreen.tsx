@@ -6,6 +6,7 @@ import {
   ScrollView,
   TouchableOpacity,
   Dimensions,
+  ImageBackground,
 } from 'react-native';
 import {useSelector} from 'react-redux';
 import {RootState} from '../store/store';
@@ -47,22 +48,36 @@ const AIInsightsScreen = ({navigation}: any) => {
   if (isAnalyzing) {
     return (
       <View style={styles.loadingContainer}>
-        <LinearGradient
-          colors={['#6C63FF', '#4CAF50']}
-          style={styles.loadingGradient}>
-          <MaterialIcons name="psychology" size={60} color="white" />
-          <Text style={styles.loadingText}>AI is analyzing your profile...</Text>
-          <Text style={styles.loadingSubtext}>
-            Generating personalized insights
-          </Text>
-        </LinearGradient>
+        <ImageBackground
+          source={{uri: 'https://earist.edu.ph/wp-content/uploads/earist-logo-1.png'}} // AI/Tech themed background
+          style={styles.loadingBackground}
+          imageStyle={styles.loadingBackgroundImage}
+          resizeMode="cover">
+          {/* Overlay for better text readability */}
+          <View style={styles.loadingOverlay} />
+          
+          <View style={styles.loadingContent}>
+            <MaterialIcons name="psychology" size={60} color="white" />
+            <Text style={styles.loadingText}>AI is analyzing your profile...</Text>
+            <Text style={styles.loadingSubtext}>
+              Generating personalized insights
+            </Text>
+          </View>
+        </ImageBackground>
       </View>
     );
   }
 
   return (
     <ScrollView style={styles.container}>
-      <LinearGradient colors={['#6C63FF', '#4CAF50']} style={styles.header}>
+      <ImageBackground
+        source={{uri: 'https://pbs.twimg.com/media/EcNN7O-UwAAmbgo.jpg'}} // Tech/workspace background
+        style={styles.header}
+        imageStyle={styles.headerImage}
+        resizeMode="cover">
+        {/* Overlay for better text readability */}
+        <View style={styles.headerOverlay} />
+        
         <TouchableOpacity
           style={styles.backButton}
           onPress={() => navigation.goBack()}>
@@ -72,7 +87,7 @@ const AIInsightsScreen = ({navigation}: any) => {
         <Text style={styles.headerSubtitle}>
           Personalized recommendations powered by AI
         </Text>
-      </LinearGradient>
+      </ImageBackground>
 
       <View style={styles.content}>
         {/* Career Success Prediction */}
@@ -252,12 +267,11 @@ const InsightCard = ({insight, navigation}: any) => {
 
       <Text style={styles.actionsLabel}>Recommended Actions:</Text>
       {insight.actionItems?.map((action: string, idx: number) => (
-  <View key={idx} style={styles.actionItem}>
-    <MaterialIcons name="check-circle" size={16} color="#4CAF50" />
-    <Text style={styles.actionText}>{action}</Text>
-  </View>
-))}
-
+        <View key={idx} style={styles.actionItem}>
+          <MaterialIcons name="check-circle" size={16} color="#4CAF50" />
+          <Text style={styles.actionText}>{action}</Text>
+        </View>
+      ))}
     </View>
   );
 };
@@ -270,11 +284,23 @@ const styles = StyleSheet.create({
   loadingContainer: {
     flex: 1,
   },
-  loadingGradient: {
+  loadingBackground: {
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
+  },
+  loadingBackgroundImage: {
+    // No additional styling needed
+  },
+  loadingOverlay: {
+    ...StyleSheet.absoluteFillObject,
+    backgroundColor: 'rgba(228, 92, 92, 0.93)', // Purple overlay with transparency
+  },
+  loadingContent: {
+    justifyContent: 'center',
+    alignItems: 'center',
     padding: 40,
+    zIndex: 1,
   },
   loadingText: {
     fontSize: 24,
@@ -293,6 +319,14 @@ const styles = StyleSheet.create({
     padding: 20,
     paddingTop: 50,
     paddingBottom: 30,
+    overflow: 'hidden',
+  },
+  headerImage: {
+    // No additional styling needed
+  },
+  headerOverlay: {
+    ...StyleSheet.absoluteFillObject,
+    backgroundColor: 'rgba(234, 82, 82, 0.6)', // Purple overlay for consistency
   },
   backButton: {
     width: 40,
@@ -302,16 +336,19 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     marginBottom: 20,
+    zIndex: 1,
   },
   headerTitle: {
     fontSize: 28,
     fontWeight: 'bold',
     color: 'white',
     marginBottom: 8,
+    zIndex: 1,
   },
   headerSubtitle: {
     fontSize: 16,
     color: 'rgba(255,255,255,0.9)',
+    zIndex: 1,
   },
   content: {
     padding: 20,
@@ -547,4 +584,3 @@ const styles = StyleSheet.create({
 });
 
 export default AIInsightsScreen;
-

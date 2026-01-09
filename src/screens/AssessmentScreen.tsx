@@ -6,6 +6,7 @@ import {
   TouchableOpacity,
   ScrollView,
   Dimensions,
+  ImageBackground,
 } from 'react-native';
 import {useDispatch, useSelector} from 'react-redux';
 import {updateAssessmentScore, updateSkills} from '../store/slices/userSlice';
@@ -25,87 +26,103 @@ const {width} = Dimensions.get('window');
 const assessmentQuestions: AssessmentQuestion[] = [
   {
     id: '1',
-    question: 'What is the time complexity of binary search?',
-    options: ['O(n)', 'O(log n)', 'O(n²)', 'O(1)'],
-    correctAnswer: 1,
-    skill: 'Algorithms',
-    difficulty: 'medium',
+    question: '_____ computing is the provision of IT services on demand.',
+    options: ['Utility', 'Grid', 'Mobile', 'Portable'],
+    correctAnswer: 0,
+    skill: 'Cloud Computing',
+    difficulty: 'easy',
   },
   {
     id: '2',
-    question: 'Which design pattern ensures a class has only one instance?',
-    options: ['Factory', 'Singleton', 'Observer', 'Strategy'],
+    question: 'Nanotechnology is being developed to make computers much faster and _____.',
+    options: ['larger', 'smaller', 'more secure', 'cheaper'],
     correctAnswer: 1,
-    skill: 'Design Patterns',
+    skill: 'Emerging Technologies',
     difficulty: 'easy',
   },
   {
     id: '3',
-    question: 'What does REST stand for?',
-    options: [
-      'Remote State Transfer',
-      'Representational State Transfer',
-      'Resource State Transfer',
-      'Remote Service Transfer',
-    ],
-    correctAnswer: 1,
-    skill: 'Web Development',
+    question: '_____ uses computer-generated, three-dimensional images to create the illusion of interaction in a real-world environment.',
+    options: ['Nanotechnology', 'Cloud computing', 'Virtual reality', 'Grid computing'],
+    correctAnswer: 2,
+    skill: 'Emerging Technologies',
     difficulty: 'easy',
   },
   {
     id: '4',
-    question: 'Which SQL command is used to retrieve data?',
-    options: ['GET', 'SELECT', 'FETCH', 'RETRIEVE'],
-    correctAnswer: 1,
-    skill: 'Database',
+    question: 'What does API stand for in software development?',
+    options: [
+      'Application Programming Interface',
+      'Advanced Programming Integration',
+      'Automated Process Interface',
+      'Application Process Integration',
+    ],
+    correctAnswer: 0,
+    skill: 'Software Development',
     difficulty: 'easy',
   },
   {
     id: '5',
-    question: 'What is the purpose of useEffect in React?',
-    options: [
-      'State management',
-      'Side effects handling',
-      'Component styling',
-      'Event handling',
-    ],
+    question: 'Which SQL command is used to retrieve data from a database?',
+    options: ['GET', 'SELECT', 'FETCH', 'RETRIEVE'],
     correctAnswer: 1,
-    skill: 'React',
-    difficulty: 'medium',
+    skill: 'Database Management',
+    difficulty: 'easy',
   },
   {
     id: '6',
-    question: 'Which sorting algorithm has best average time complexity?',
-    options: ['Bubble Sort', 'Quick Sort', 'Selection Sort', 'Insertion Sort'],
-    correctAnswer: 1,
-    skill: 'Algorithms',
-    difficulty: 'medium',
+    question: 'What is the primary purpose of a firewall in network security?',
+    options: [
+      'Speed up internet connection',
+      'Store passwords securely',
+      'Block unauthorized network access',
+      'Encrypt all data automatically',
+    ],
+    correctAnswer: 2,
+    skill: 'Cybersecurity',
+    difficulty: 'easy',
   },
   {
     id: '7',
-    question: 'What is the purpose of Docker?',
+    question: 'Which programming paradigm focuses on objects and classes?',
+    options: ['Procedural', 'Object-Oriented', 'Functional', 'Logic'],
+    correctAnswer: 1,
+    skill: 'Programming Fundamentals',
+    difficulty: 'easy',
+  },
+  {
+    id: '8',
+    question: 'What does HTML stand for in web development?',
     options: [
-      'Code versioning',
-      'Containerization',
+      'Hyper Text Markup Language',
+      'High Tech Modern Language',
+      'Home Tool Markup Language',
+      'Hyperlinks and Text Markup Language',
+    ],
+    correctAnswer: 0,
+    skill: 'Web Development',
+    difficulty: 'easy',
+  },
+  {
+    id: '9',
+    question: 'What is the main purpose of Docker in software development?',
+    options: [
+      'Code editing and compilation',
+      'Application containerization',
       'Database management',
-      'Web hosting',
+      'Network traffic monitoring',
     ],
     correctAnswer: 1,
     skill: 'DevOps',
     difficulty: 'medium',
   },
   {
-    id: '8',
-    question: 'What does API stand for?',
-    options: [
-      'Application Programming Interface',
-      'Advanced Programming Interface',
-      'Application Process Interface',
-      'Advanced Process Integration',
-    ],
-    correctAnswer: 0,
-    skill: 'Web Development',
-    difficulty: 'easy',
+    id: '10',
+    question: 'Which data structure uses the LIFO (Last In First Out) principle?',
+    options: ['Queue', 'Stack', 'Array', 'Linked List'],
+    correctAnswer: 1,
+    skill: 'Data Structures',
+    difficulty: 'medium',
   },
 ];
 
@@ -207,10 +224,13 @@ const AssessmentScreen = ({navigation}: any) => {
 
   if (isComplete) {
     return (
-      <View style={styles.container}>
-        <LinearGradient
-          colors={['#6C63FF', '#4CAF50']}
-          style={styles.resultsContainer}>
+      <ImageBackground
+        source={{uri: 'https://earist.edu.ph/wp-content/uploads/earist-logo-1.png'}}
+        style={styles.container}
+        resizeMode="cover">
+        <View style={styles.resultsOverlay} />
+        
+        <View style={styles.resultsContainer}>
           <Text style={styles.resultsTitle}>Assessment Complete!</Text>
           <View style={styles.scoreCircle}>
             <Text style={styles.scoreText}>{score}%</Text>
@@ -218,10 +238,9 @@ const AssessmentScreen = ({navigation}: any) => {
           </View>
 
           <View style={styles.resultsCard}>
-            <Text style={styles.resultsCardTitle}>Your Skill Profile</Text>
+            <Text style={styles.resultsCardTitle}>Your IT Skill Profile</Text>
             <Text style={styles.resultsCardText}>
-              We've analyzed your strengths and created a personalized learning
-              path just for you.
+              We've analyzed your technical strengths across {user?.skills?.length || 0} IT domains and created a personalized career path just for you.
             </Text>
 
             <View style={styles.statsRow}>
@@ -229,7 +248,7 @@ const AssessmentScreen = ({navigation}: any) => {
                 <Text style={styles.statValue}>
                   {user?.skills?.length || 0}
                 </Text>
-                <Text style={styles.statText}>Skills Assessed</Text>
+                <Text style={styles.statText}>IT Skills Assessed</Text>
               </View>
               <View style={styles.statItem}>
                 <Text style={styles.statValue}>5</Text>
@@ -245,8 +264,8 @@ const AssessmentScreen = ({navigation}: any) => {
               <Text style={styles.completeButtonText}>View My Dashboard</Text>
             </TouchableOpacity>
           </View>
-        </LinearGradient>
-      </View>
+        </View>
+      </ImageBackground>
     );
   }
 
@@ -263,7 +282,7 @@ const AssessmentScreen = ({navigation}: any) => {
           <Progress.Bar
             progress={progress}
             width={width - 120}
-            color="#6C63FF"
+            color="#d83636ff"
             unfilledColor="#E0E0E0"
             borderWidth={0}
             height={6}
@@ -275,6 +294,9 @@ const AssessmentScreen = ({navigation}: any) => {
       </View>
 
       <ScrollView style={styles.content}>
+        <View style={styles.categoryBadge}>
+          <Text style={styles.categoryText}>{question.skill}</Text>
+        </View>
         <Text style={styles.questionNumber}>Question {currentQuestion + 1}</Text>
         <Text style={styles.question}>{question.question}</Text>
 
@@ -317,7 +339,7 @@ const AssessmentScreen = ({navigation}: any) => {
             colors={
               selectedAnswer === null
                 ? ['#CCC', '#CCC']
-                : ['#6C63FF', '#4CAF50']
+                : ['#ea6666ff', '#db3838ff']
             }
             style={styles.gradient}>
             <Text style={styles.nextButtonText}>
@@ -363,9 +385,22 @@ const styles = StyleSheet.create({
     flex: 1,
     padding: 20,
   },
+  categoryBadge: {
+    alignSelf: 'flex-start',
+    backgroundColor: '#6C63FF',
+    paddingHorizontal: 12,
+    paddingVertical: 6,
+    borderRadius: 12,
+    marginBottom: 10,
+  },
+  categoryText: {
+    color: 'white',
+    fontSize: 12,
+    fontWeight: '600',
+  },
   questionNumber: {
     fontSize: 14,
-    color: '#6C63FF',
+    color: '#7F8C8D',
     fontWeight: '600',
     marginBottom: 10,
   },
@@ -426,6 +461,7 @@ const styles = StyleSheet.create({
   },
   footer: {
     padding: 20,
+    paddingBottom: 35, 
     backgroundColor: 'white',
     borderTopWidth: 1,
     borderTopColor: '#E0E0E0',
@@ -446,17 +482,23 @@ const styles = StyleSheet.create({
     fontSize: 18,
     fontWeight: '600',
   },
+  resultsOverlay: {
+    ...StyleSheet.absoluteFillObject,
+    backgroundColor: 'rgba(228, 92, 92, 0.93)',
+  },
   resultsContainer: {
     flex: 1,
     padding: 20,
     justifyContent: 'center',
     alignItems: 'center',
+    zIndex: 1,
   },
   resultsTitle: {
     fontSize: 32,
     fontWeight: 'bold',
     color: 'white',
     marginBottom: 30,
+    zIndex: 1,
   },
   scoreCircle: {
     width: 180,
@@ -466,6 +508,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     marginBottom: 40,
+    zIndex: 1,
   },
   scoreText: {
     fontSize: 48,
@@ -482,6 +525,7 @@ const styles = StyleSheet.create({
     borderRadius: 20,
     padding: 25,
     width: '100%',
+    zIndex: 1,
   },
   resultsCardTitle: {
     fontSize: 20,
@@ -517,7 +561,7 @@ const styles = StyleSheet.create({
     textAlign: 'center',
   },
   completeButton: {
-    backgroundColor: '#6C63FF',
+    backgroundColor: '#e6594fff',
     borderRadius: 12,
     paddingVertical: 16,
     alignItems: 'center',

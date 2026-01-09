@@ -5,6 +5,7 @@ import {
   StyleSheet,
   ScrollView,
   TouchableOpacity,
+  ImageBackground,
 } from 'react-native';
 import {useSelector, useDispatch} from 'react-redux';
 import {RootState} from '../store/store';
@@ -42,7 +43,14 @@ const CourseDetailScreen = ({route, navigation}: any) => {
   return (
     <View style={styles.container}>
       <ScrollView>
-        <LinearGradient colors={['#6C63FF', '#4CAF50']} style={styles.header}>
+        <ImageBackground
+          source={{uri: 'https://pbs.twimg.com/media/EcNN7O-UwAAmbgo.jpg'}} // Learning/classroom themed background
+          style={styles.header}
+          imageStyle={styles.headerImage}
+          resizeMode="cover">
+          {/* Overlay for better text readability */}
+          <View style={styles.headerOverlay} />
+          
           <TouchableOpacity
             style={styles.backButton}
             onPress={() => navigation.goBack()}>
@@ -65,7 +73,7 @@ const CourseDetailScreen = ({route, navigation}: any) => {
               <Text style={styles.metaText}>{course.duration} hours</Text>
             </View>
           </View>
-        </LinearGradient>
+        </ImageBackground>
 
         <View style={styles.content}>
           <View style={styles.section}>
@@ -160,7 +168,7 @@ const CourseDetailScreen = ({route, navigation}: any) => {
           </View>
           <TouchableOpacity style={styles.enrollButton} onPress={handleEnroll}>
             <LinearGradient
-              colors={['#6C63FF', '#4CAF50']}
+              colors={['#df4f4f', '#FF6B6B']}
               style={styles.gradient}>
               <Text style={styles.enrollButtonText}>Enroll Now</Text>
             </LinearGradient>
@@ -180,6 +188,14 @@ const styles = StyleSheet.create({
     padding: 20,
     paddingTop: 50,
     paddingBottom: 30,
+    overflow: 'hidden',
+  },
+  headerImage: {
+    // No additional styling needed
+  },
+  headerOverlay: {
+    ...StyleSheet.absoluteFillObject,
+    backgroundColor: 'rgba(234, 82, 82, 0.6)', // Purple overlay for consistency
   },
   backButton: {
     width: 40,
@@ -189,6 +205,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     marginBottom: 20,
+    zIndex: 1,
   },
   courseTitle: {
     fontSize: 26,
@@ -196,10 +213,12 @@ const styles = StyleSheet.create({
     color: 'white',
     marginBottom: 15,
     lineHeight: 34,
+    zIndex: 1,
   },
   courseMetaRow: {
     flexDirection: 'row',
     flexWrap: 'wrap',
+    zIndex: 1,
   },
   metaItem: {
     flexDirection: 'row',

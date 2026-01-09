@@ -1,7 +1,5 @@
-
-
 import React, {useEffect} from 'react';
-import {View, Text, StyleSheet, Animated} from 'react-native';
+import {View, Text, StyleSheet, Animated, ImageBackground} from 'react-native';
 import {LinearGradient} from 'expo-linear-gradient';
 import {MaterialIcons} from '@expo/vector-icons';
 import AuthService from '../services/authService';
@@ -37,7 +35,14 @@ const SplashScreen = ({navigation}: any) => {
   }, []);
 
   return (
-    <LinearGradient colors={['#5163daff', '#4ea8dcff']} style={styles.container}>
+    <ImageBackground
+      source={{uri: 'https://earist.edu.ph/wp-content/uploads/earist-logo-1.png'}} // Education/learning themed background
+      style={styles.container}
+      imageStyle={styles.backgroundImage}
+      resizeMode="cover">
+      {/* Overlay for better text readability */}
+      <View style={styles.overlay} />
+      
       <Animated.View
         style={[
           styles.logoContainer,
@@ -50,7 +55,7 @@ const SplashScreen = ({navigation}: any) => {
         <Text style={styles.title}>SkillForge</Text>
         <Text style={styles.subtitle}>AI-Powered Career Growth</Text>
       </Animated.View>
-    </LinearGradient>
+    </ImageBackground>
   );
 };
 
@@ -60,8 +65,16 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
   },
+  backgroundImage: {
+    // No additional styling needed
+  },
+  overlay: {
+    ...StyleSheet.absoluteFillObject,
+    backgroundColor: 'rgba(228, 92, 92, 0.93)', // Blue overlay matching original gradient
+  },
   logoContainer: {
     alignItems: 'center',
+    zIndex: 1,
   },
   title: {
     fontSize: 48,
@@ -77,4 +90,3 @@ const styles = StyleSheet.create({
 });
 
 export default SplashScreen;
-
