@@ -12,24 +12,24 @@ import {
 } from 'react-native';
 import {useSelector, useDispatch} from 'react-redux';
 import {RootState} from '../store/store';
-import {enrollCourse, refreshCourses} from '../store/slices/coursesSlice';
+import { enrollCourse, loadCourses } from '../store/slices/coursesSlice';
 import {MaterialIcons} from '@expo/vector-icons';
 import * as Progress from 'react-native-progress';
 import {Course} from '../types';
+import courseService from '../services/courseService';
 
 const {width} = Dimensions.get('window');
 
 const LearningScreen = ({navigation}: any) => {
   const dispatch = useDispatch();
-  const allCourses = useSelector((state: RootState) => state.courses.allCourses);
-  const recommendedCourses = useSelector(
-    (state: RootState) => state.courses.recommendedCourses,
-  );
   const enrolledCourses = useSelector(
     (state: RootState) => state.courses.enrolledCourses,
   );
   const isLoading = useSelector((state: RootState) => state.courses.isLoading);
+  const user = useSelector((state: RootState) => state.user.currentUser);
 
+  const [allCourses, setAllCourses] = useState<Course[]>([]);
+  const [recommendedCourses, setRecommendedCourses] = useState<Course[]>([]);
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('All');
   const [selectedLevel, setSelectedLevel] = useState('All');
@@ -37,49 +37,77 @@ const LearningScreen = ({navigation}: any) => {
   const [refreshing, setRefreshing] = useState(false);
   const [categories, setCategories] = useState<string[]>(['All']);
 
-  // Extract unique categories from all courses
-const getUniqueCategories = (courses: Course[]) => {
-  const categories = courses.map(c => c.category);
-  return ['All', ...Array.from(new Set(categories))];
-};
-
-// Filter courses based on search, category, level
-const filterCourses = (
-  courses: Course[],
-  filters: { category: string; level: string; search: string }
-) => {
-  return courses.filter(course => {
-    const matchesCategory =
-      filters.category === 'All' || course.category === filters.category;
-
-    const matchesLevel =
-      filters.level === 'All' || course.level === filters.level;
-
-    const matchesSearch =
-      course.title.toLowerCase().includes(filters.search.toLowerCase()) ||
-      course.description.toLowerCase().includes(filters.search.toLowerCase());
-
-    return matchesCategory && matchesLevel && matchesSearch;
-  });
-};
-
-// Sort courses by rating, enrolled, or duration
-const sortCourses = (courses: Course[], sortBy: 'rating' | 'enrolled' | 'duration') => {
-  return [...courses].sort((a, b) => {
-    if (sortBy === 'rating') return b.rating - a.rating;
-    if (sortBy === 'enrolled') return b.enrolled - a.enrolled;
-    if (sortBy === 'duration') return a.duration - b.duration;
-    return 0;
-  });
-};
-
-  // Extract categories from courses
+  // Load courses on mount
   useEffect(() => {
-    if (allCourses.length > 0) {
-      const cats = getUniqueCategories(allCourses);
-      setCategories(cats);
+    loadCourses();
+  }, []);
+
+  // Generate recommendations when user data changes
+  useEffect(() => {
+    if (user && allCourses.length > 0) {
+      generateRecommendations();
     }
-  }, [allCourses]);
+  }, [user, allCourses]);
+
+  const loadCourses = () => {
+    try {
+      const courses = courseService.getAllCourses();
+      setAllCourses(courses);
+      
+      const cats = courseService.getUniqueCategories();
+      setCategories(['All', ...cats]);
+    } catch (error) {
+      console.error('Error loading courses:', error);
+    }
+  };
+
+  const generateRecommendations = () => {
+    if (!user) return;
+
+    try {
+      const userSkills = user.skills?.map((s: any) => s.name) || [];
+      const targetRole = user.targetRole || 'Web Developer';
+      
+      // Get AI-based recommendations using the service
+      const recommended = courseService.createLearningPath(userSkills, targetRole);
+      setRecommendedCourses(recommended.slice(0, 5));
+    } catch (error) {
+      console.error('Error generating recommendations:', error);
+    }
+  };
+
+  // Filter courses based on search, category, level
+  const filterCourses = (
+    courses: Course[],
+    filters: { category: string; level: string; search: string }
+  ) => {
+    return courses.filter(course => {
+      const matchesCategory =
+        filters.category === 'All' || course.category === filters.category;
+
+      const matchesLevel =
+        filters.level === 'All' || course.level === filters.level;
+
+      const matchesSearch =
+        course.title.toLowerCase().includes(filters.search.toLowerCase()) ||
+        course.description.toLowerCase().includes(filters.search.toLowerCase()) ||
+        course.skills.some(skill => 
+          skill.toLowerCase().includes(filters.search.toLowerCase())
+        );
+
+      return matchesCategory && matchesLevel && matchesSearch;
+    });
+  };
+
+  // Sort courses by rating, enrolled, or duration
+  const sortCourses = (courses: Course[], sortBy: 'rating' | 'enrolled' | 'duration') => {
+    return [...courses].sort((a, b) => {
+      if (sortBy === 'rating') return b.rating - a.rating;
+      if (sortBy === 'enrolled') return b.enrolled - a.enrolled;
+      if (sortBy === 'duration') return a.duration - b.duration;
+      return 0;
+    });
+  };
 
   // Filter and sort courses
   const filteredCourses = React.useMemo(() => {
@@ -95,13 +123,17 @@ const sortCourses = (courses: Course[], sortBy: 'rating' | 'enrolled' | 'duratio
   const onRefresh = useCallback(async () => {
     setRefreshing(true);
     try {
+      loadCourses();
+      if (user) {
+        generateRecommendations();
+      }
       // @ts-ignore
       await dispatch(refreshCourses());
     } catch (error) {
       console.error('Refresh failed:', error);
     }
     setRefreshing(false);
-  }, [dispatch]);
+  }, [dispatch, user]);
 
   const handleEnroll = useCallback((course: Course) => {
     dispatch(enrollCourse(course));
@@ -202,10 +234,16 @@ const sortCourses = (courses: Course[], sortBy: 'rating' | 'enrolled' | 'duratio
       {/* Recommended Section */}
       {recommendedCourses.length > 0 && (
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>Recommended for You</Text>
+          <View style={styles.sectionHeaderRow}>
+            <Text style={styles.sectionTitle}>Recommended for You</Text>
+            <View style={styles.aiChip}>
+              <MaterialIcons name="auto-awesome" size={14} color="#FFD700" />
+              <Text style={styles.aiChipText}>AI</Text>
+            </View>
+          </View>
           <FlatList
             horizontal
-            data={recommendedCourses.slice(0, 5)}
+            data={recommendedCourses}
             renderItem={renderRecommendedCard}
             keyExtractor={item => `rec_${item.id}`}
             showsHorizontalScrollIndicator={false}
@@ -489,11 +527,30 @@ const styles = StyleSheet.create({
   section: {
     marginBottom: 25,
   },
+  sectionHeaderRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginBottom: 15,
+  },
   sectionTitle: {
     fontSize: 20,
     fontWeight: 'bold',
     color: '#2C3E50',
-    marginBottom: 15,
+  },
+  aiChip: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: '#FFF9E6',
+    paddingHorizontal: 8,
+    paddingVertical: 4,
+    borderRadius: 12,
+    marginLeft: 10,
+  },
+  aiChipText: {
+    fontSize: 11,
+    fontWeight: '700',
+    color: '#FFB300',
+    marginLeft: 4,
   },
   horizontalList: {
     paddingRight: 20,

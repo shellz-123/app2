@@ -1,0 +1,624 @@
+{
+  "jobs": [
+    {
+      "id": "job_001",
+      "title": "Junior Web Developer",
+      "company": "Accenture Philippines",
+      "location": "Taguig City, Metro Manila",
+      "type": "Full-time",
+      "salary": "₱25,000 - ₱35,000",
+      "salaryMin": 25000,
+      "salaryMax": 35000,
+      "matchScore": 0,
+      "requiredSkills": ["HTML", "CSS", "JavaScript", "React", "Git"],
+      "preferredSkills": ["TypeScript", "Node.js", "REST API"],
+      "description": "We are looking for a motivated Junior Web Developer to join our growing team. You'll work on exciting web applications for international clients.",
+      "postedDate": "2026-01-05",
+      "benefits": ["HMO", "13th Month Pay", "Flexible Hours", "Learning Budget"],
+      "applicationDeadline": "2026-02-05",
+      "remote": true,
+      "experienceLevel": "Entry Level",
+      "responsibilities": [
+        "Develop responsive web applications",
+        "Collaborate with design team",
+        "Write clean, maintainable code",
+        "Participate in code reviews"
+      ],
+      "qualifications": [
+        "Bachelor's degree in Computer Science or related field",
+        "Strong foundation in HTML, CSS, JavaScript",
+        "Familiarity with React framework",
+        "Good communication skills"
+      ]
+    },
+    {
+      "id": "job_002",
+      "title": "Frontend Developer",
+      "company": "Thinking Machines Data Science",
+      "location": "Makati City, Metro Manila",
+      "type": "Full-time",
+      "salary": "₱40,000 - ₱55,000",
+      "salaryMin": 40000,
+      "salaryMax": 55000,
+      "matchScore": 0,
+      "requiredSkills": ["JavaScript", "React", "TypeScript", "CSS", "HTML"],
+      "preferredSkills": ["Next.js", "Tailwind CSS", "Redux", "GraphQL"],
+      "description": "Join our team building data visualization tools and web applications for data science projects.",
+      "postedDate": "2026-01-07",
+      "benefits": ["HMO with dependents", "Work from home allowance", "Training programs"],
+      "applicationDeadline": "2026-02-15",
+      "remote": true,
+      "experienceLevel": "Mid Level",
+      "responsibilities": [
+        "Build interactive data visualization interfaces",
+        "Optimize application performance",
+        "Implement responsive designs",
+        "Work with data science team"
+      ],
+      "qualifications": [
+        "2+ years frontend development experience",
+        "Strong React and TypeScript skills",
+        "Experience with state management",
+        "Portfolio of web applications"
+      ]
+    },
+    {
+      "id": "job_003",
+      "title": "IT Support Specialist",
+      "company": "Ayala Corporation",
+      "location": "Makati City, Metro Manila",
+      "type": "Full-time",
+      "salary": "₱22,000 - ₱30,000",
+      "salaryMin": 22000,
+      "salaryMax": 30000,
+      "matchScore": 0,
+      "requiredSkills": ["Windows", "Microsoft Office", "Troubleshooting", "Networking"],
+      "preferredSkills": ["Active Directory", "ITIL", "Customer Service"],
+      "description": "Provide technical support to employees across various Ayala business units.",
+      "postedDate": "2026-01-06",
+      "benefits": ["HMO", "Retirement Plan", "Employee Discounts"],
+      "applicationDeadline": "2026-01-25",
+      "remote": false,
+      "experienceLevel": "Entry Level",
+      "responsibilities": [
+        "Respond to technical support requests",
+        "Troubleshoot hardware and software issues",
+        "Maintain IT documentation",
+        "Setup and configure user accounts"
+      ],
+      "qualifications": [
+        "Graduate of IT or related course",
+        "Basic networking knowledge",
+        "Good problem-solving skills",
+        "Customer service orientation"
+      ]
+    },
+    {
+      "id": "job_004",
+      "title": "Full Stack Developer",
+      "company": "Globe Telecom",
+      "location": "Bonifacio Global City, Taguig",
+      "type": "Full-time",
+      "salary": "₱50,000 - ₱70,000",
+      "salaryMin": 50000,
+      "salaryMax": 70000,
+      "matchScore": 0,
+      "requiredSkills": ["JavaScript", "React", "Node.js", "MongoDB", "REST API"],
+      "preferredSkills": ["AWS", "Docker", "Microservices", "TypeScript"],
+      "description": "Build and maintain digital services platforms for Globe's millions of customers.",
+      "postedDate": "2026-01-08",
+      "benefits": ["HMO with dependents", "Stock options", "Gym membership", "Learning budget"],
+      "applicationDeadline": "2026-02-20",
+      "remote": true,
+      "experienceLevel": "Mid Level",
+      "responsibilities": [
+        "Develop full-stack web applications",
+        "Design and implement APIs",
+        "Optimize database queries",
+        "Collaborate with product team"
+      ],
+      "qualifications": [
+        "3+ years development experience",
+        "Strong JavaScript and Node.js skills",
+        "Experience with cloud platforms",
+        "Understanding of agile methodologies"
+      ]
+    },
+    {
+      "id": "job_005",
+      "title": "Data Analyst",
+      "company": "BDO Unibank",
+      "location": "Ortigas Center, Pasig City",
+      "type": "Full-time",
+      "salary": "₱45,000 - ₱60,000",
+      "salaryMin": 45000,
+      "salaryMax": 60000,
+      "matchScore": 0,
+      "requiredSkills": ["SQL", "Python", "Excel", "Data Visualization", "Statistics"],
+      "preferredSkills": ["Tableau", "Power BI", "R", "Machine Learning"],
+      "description": "Analyze banking data to support business decisions and improve customer experience.",
+      "postedDate": "2026-01-04",
+      "benefits": ["HMO", "Performance bonus", "Retirement plan", "Free parking"],
+      "applicationDeadline": "2026-02-10",
+      "remote": false,
+      "experienceLevel": "Mid Level",
+      "responsibilities": [
+        "Analyze customer and transaction data",
+        "Create dashboards and reports",
+        "Identify trends and insights",
+        "Present findings to stakeholders"
+      ],
+      "qualifications": [
+        "Bachelor's in Statistics, Mathematics, or related field",
+        "2+ years data analysis experience",
+        "Proficient in SQL and Python",
+        "Strong analytical thinking"
+      ]
+    },
+    {
+      "id": "job_006",
+      "title": "Mobile App Developer (React Native)",
+      "company": "GCash",
+      "location": "Bonifacio Global City, Taguig",
+      "type": "Full-time",
+      "salary": "₱55,000 - ₱75,000",
+      "salaryMin": 55000,
+      "salaryMax": 75000,
+      "matchScore": 0,
+      "requiredSkills": ["React Native", "JavaScript", "TypeScript", "Mobile Development"],
+      "preferredSkills": ["iOS", "Android", "Redux", "Firebase"],
+      "description": "Develop and maintain the GCash mobile app used by millions of Filipinos.",
+      "postedDate": "2026-01-09",
+      "benefits": ["HMO with dependents", "Stock options", "Free meals", "Transportation allowance"],
+      "applicationDeadline": "2026-02-28",
+      "remote": true,
+      "experienceLevel": "Mid Level",
+      "responsibilities": [
+        "Build mobile app features",
+        "Optimize app performance",
+        "Implement security best practices",
+        "Fix bugs and improve UX"
+      ],
+      "qualifications": [
+        "3+ years React Native experience",
+        "Strong JavaScript/TypeScript skills",
+        "Published apps on App/Play Store",
+        "Understanding of payment systems"
+      ]
+    },
+    {
+      "id": "job_007",
+      "title": "Cybersecurity Analyst",
+      "company": "Smart Communications",
+      "location": "Makati City, Metro Manila",
+      "type": "Full-time",
+      "salary": "₱60,000 - ₱85,000",
+      "salaryMin": 60000,
+      "salaryMax": 85000,
+      "matchScore": 0,
+      "requiredSkills": ["Network Security", "Cybersecurity", "Risk Assessment", "SIEM"],
+      "preferredSkills": ["Penetration Testing", "CISSP", "Firewall Management"],
+      "description": "Protect Smart's network infrastructure and customer data from cyber threats.",
+      "postedDate": "2026-01-03",
+      "benefits": ["HMO", "Security certifications budget", "Night differential", "Free mobile plan"],
+      "applicationDeadline": "2026-01-30",
+      "remote": false,
+      "experienceLevel": "Mid Level",
+      "responsibilities": [
+        "Monitor security systems",
+        "Investigate security incidents",
+        "Conduct vulnerability assessments",
+        "Implement security policies"
+      ],
+      "qualifications": [
+        "Bachelor's in IT or Cybersecurity",
+        "2+ years security experience",
+        "Knowledge of security frameworks",
+        "Security certifications preferred"
+      ]
+    },
+    {
+      "id": "job_008",
+      "title": "UI/UX Designer",
+      "company": "Zalora Philippines",
+      "location": "Makati City, Metro Manila",
+      "type": "Full-time",
+      "salary": "₱40,000 - ₱55,000",
+      "salaryMin": 40000,
+      "salaryMax": 55000,
+      "matchScore": 0,
+      "requiredSkills": ["Figma", "UI Design", "UX Design", "Prototyping", "User Research"],
+      "preferredSkills": ["Adobe XD", "Sketch", "HTML/CSS", "Animation"],
+      "description": "Design beautiful and intuitive e-commerce experiences for Zalora customers.",
+      "postedDate": "2026-01-07",
+      "benefits": ["HMO", "Shopping discounts", "Flexible hours", "Work from home"],
+      "applicationDeadline": "2026-02-15",
+      "remote": true,
+      "experienceLevel": "Mid Level",
+      "responsibilities": [
+        "Design mobile and web interfaces",
+        "Conduct user research",
+        "Create prototypes and wireframes",
+        "Collaborate with developers"
+      ],
+      "qualifications": [
+        "2+ years UI/UX design experience",
+        "Strong Figma skills",
+        "Portfolio of e-commerce projects",
+        "Understanding of user-centered design"
+      ]
+    },
+    {
+      "id": "job_009",
+      "title": "DevOps Engineer",
+      "company": "Kumu",
+      "location": "Bonifacio Global City, Taguig",
+      "type": "Full-time",
+      "salary": "₱70,000 - ₱95,000",
+      "salaryMin": 70000,
+      "salaryMax": 95000,
+      "matchScore": 0,
+      "requiredSkills": ["AWS", "Docker", "Kubernetes", "CI/CD", "Linux"],
+      "preferredSkills": ["Terraform", "Jenkins", "Monitoring", "Python"],
+      "description": "Manage infrastructure and deployment pipelines for Kumu's livestreaming platform.",
+      "postedDate": "2026-01-08",
+      "benefits": ["HMO with dependents", "Stock options", "Latest equipment", "Learning budget"],
+      "applicationDeadline": "2026-02-20",
+      "remote": true,
+      "experienceLevel": "Senior Level",
+      "responsibilities": [
+        "Manage cloud infrastructure",
+        "Implement CI/CD pipelines",
+        "Monitor system performance",
+        "Ensure high availability"
+      ],
+      "qualifications": [
+        "4+ years DevOps experience",
+        "Strong AWS knowledge",
+        "Experience with containerization",
+        "Scripting skills (Python, Bash)"
+      ]
+    },
+    {
+      "id": "job_010",
+      "title": "Backend Developer (Node.js)",
+      "company": "PayMongo",
+      "location": "Makati City, Metro Manila",
+      "type": "Full-time",
+      "salary": "₱50,000 - ₱70,000",
+      "salaryMin": 50000,
+      "salaryMax": 70000,
+      "matchScore": 0,
+      "requiredSkills": ["Node.js", "JavaScript", "MongoDB", "REST API", "Express.js"],
+      "preferredSkills": ["TypeScript", "PostgreSQL", "Microservices", "Redis"],
+      "description": "Build robust payment APIs and backend services for Philippine businesses.",
+      "postedDate": "2026-01-06",
+      "benefits": ["HMO", "Stock options", "Remote work", "Conference budget"],
+      "applicationDeadline": "2026-02-10",
+      "remote": true,
+      "experienceLevel": "Mid Level",
+      "responsibilities": [
+        "Develop payment APIs",
+        "Optimize database performance",
+        "Implement security measures",
+        "Write technical documentation"
+      ],
+      "qualifications": [
+        "3+ years Node.js experience",
+        "Strong understanding of payment systems",
+        "Experience with databases",
+        "API design experience"
+      ]
+    },
+    {
+      "id": "job_011",
+      "title": "QA Engineer",
+      "company": "Booky",
+      "location": "Pasig City, Metro Manila",
+      "type": "Full-time",
+      "salary": "₱35,000 - ₱50,000",
+      "salaryMin": 35000,
+      "salaryMax": 50000,
+      "matchScore": 0,
+      "requiredSkills": ["Manual Testing", "Test Cases", "Bug Tracking", "Agile"],
+      "preferredSkills": ["Automation Testing", "Selenium", "API Testing", "SQL"],
+      "description": "Ensure quality of Booky's food delivery and restaurant booking platform.",
+      "postedDate": "2026-01-05",
+      "benefits": ["HMO", "Food allowance", "Flexible hours"],
+      "applicationDeadline": "2026-01-28",
+      "remote": true,
+      "experienceLevel": "Entry Level",
+      "responsibilities": [
+        "Create and execute test cases",
+        "Identify and document bugs",
+        "Perform regression testing",
+        "Collaborate with development team"
+      ],
+      "qualifications": [
+        "1-2 years QA experience",
+        "Understanding of testing methodologies",
+        "Attention to detail",
+        "Good communication skills"
+      ]
+    },
+    {
+      "id": "job_012",
+      "title": "Machine Learning Engineer",
+      "company": "Unionbank",
+      "location": "Pasig City, Metro Manila",
+      "type": "Full-time",
+      "salary": "₱80,000 - ₱120,000",
+      "salaryMin": 80000,
+      "salaryMax": 120000,
+      "matchScore": 0,
+      "requiredSkills": ["Python", "Machine Learning", "TensorFlow", "Data Science", "Statistics"],
+      "preferredSkills": ["Deep Learning", "NLP", "AWS SageMaker", "MLOps"],
+      "description": "Develop AI/ML models for banking applications including fraud detection and customer insights.",
+      "postedDate": "2026-01-09",
+      "benefits": ["HMO with dependents", "Performance bonus", "Conference budget", "Stock options"],
+      "applicationDeadline": "2026-02-28",
+      "remote": true,
+      "experienceLevel": "Senior Level",
+      "responsibilities": [
+        "Design and train ML models",
+        "Deploy models to production",
+        "Analyze model performance",
+        "Research new ML techniques"
+      ],
+      "qualifications": [
+        "Master's in Computer Science or related field",
+        "4+ years ML experience",
+        "Strong Python and ML frameworks",
+        "Published research or kaggle medals preferred"
+      ]
+    },
+    {
+      "id": "job_013",
+      "title": "WordPress Developer",
+      "company": "Philippine Daily Inquirer",
+      "location": "Makati City, Metro Manila",
+      "type": "Full-time",
+      "salary": "₱30,000 - ₱45,000",
+      "salaryMin": 30000,
+      "salaryMax": 45000,
+      "matchScore": 0,
+      "requiredSkills": ["WordPress", "PHP", "HTML", "CSS", "JavaScript"],
+      "preferredSkills": ["MySQL", "Theme Development", "Plugin Development"],
+      "description": "Maintain and enhance the Inquirer.net news portal and related WordPress sites.",
+      "postedDate": "2026-01-04",
+      "benefits": ["HMO", "Press pass", "Flexible hours"],
+      "applicationDeadline": "2026-02-05",
+      "remote": false,
+      "experienceLevel": "Mid Level",
+      "responsibilities": [
+        "Develop custom WordPress themes",
+        "Maintain news portal",
+        "Optimize site performance",
+        "Implement new features"
+      ],
+      "qualifications": [
+        "2+ years WordPress development",
+        "Strong PHP skills",
+        "Experience with high-traffic sites",
+        "Understanding of SEO"
+      ]
+    },
+    {
+      "id": "job_014",
+      "title": "Junior Data Scientist",
+      "company": "Sprout Solutions",
+      "location": "Makati City, Metro Manila",
+      "type": "Full-time",
+      "salary": "₱40,000 - ₱55,000",
+      "salaryMin": 40000,
+      "salaryMax": 55000,
+      "matchScore": 0,
+      "requiredSkills": ["Python", "Statistics", "Data Analysis", "SQL", "Machine Learning"],
+      "preferredSkills": ["R", "Pandas", "Scikit-learn", "Data Visualization"],
+      "description": "Analyze HR data and build predictive models for HR tech platform.",
+      "postedDate": "2026-01-08",
+      "benefits": ["HMO", "Learning budget", "Flexible work setup"],
+      "applicationDeadline": "2026-02-15",
+      "remote": true,
+      "experienceLevel": "Entry Level",
+      "responsibilities": [
+        "Analyze HR and payroll data",
+        "Build predictive models",
+        "Create data visualizations",
+        "Support product decisions with data"
+      ],
+      "qualifications": [
+        "Bachelor's in Statistics, Math, or CS",
+        "Strong Python and SQL skills",
+        "Understanding of ML concepts",
+        "Good problem-solving abilities"
+      ]
+    },
+    {
+      "id": "job_015",
+      "title": "Systems Administrator",
+      "company": "SM Supermalls",
+      "location": "Pasay City, Metro Manila",
+      "type": "Full-time",
+      "salary": "₱35,000 - ₱50,000",
+      "salaryMin": 35000,
+      "salaryMax": 50000,
+      "matchScore": 0,
+      "requiredSkills": ["Linux", "Windows Server", "Networking", "Virtualization"],
+      "preferredSkills": ["VMware", "Active Directory", "Backup Solutions", "Security"],
+      "description": "Manage IT infrastructure across multiple SM mall locations.",
+      "postedDate": "2026-01-07",
+      "benefits": ["HMO", "Shopping discounts", "Transportation allowance"],
+      "applicationDeadline": "2026-02-10",
+      "remote": false,
+      "experienceLevel": "Mid Level",
+      "responsibilities": [
+        "Maintain servers and network",
+        "Manage user accounts",
+        "Implement backup procedures",
+        "Monitor system performance"
+      ],
+      "qualifications": [
+        "Bachelor's in IT or related field",
+        "2+ years sysadmin experience",
+        "Linux and Windows skills",
+        "Problem-solving abilities"
+      ]
+    },
+    {
+      "id": "job_016",
+      "title": "Digital Marketing Specialist",
+      "company": "Lazada Philippines",
+      "location": "Taguig City, Metro Manila",
+      "type": "Full-time",
+      "salary": "₱30,000 - ₱45,000",
+      "salaryMin": 30000,
+      "salaryMax": 45000,
+      "matchScore": 0,
+      "requiredSkills": ["Digital Marketing", "SEO", "Social Media Marketing", "Google Analytics"],
+      "preferredSkills": ["SEM", "Content Marketing", "Email Marketing", "A/B Testing"],
+      "description": "Drive online traffic and sales for Lazada's e-commerce platform.",
+      "postedDate": "2026-01-06",
+      "benefits": ["HMO", "Shopping vouchers", "Performance bonus"],
+      "applicationDeadline": "2026-02-08",
+      "remote": true,
+      "experienceLevel": "Entry Level",
+      "responsibilities": [
+        "Manage digital campaigns",
+        "Optimize SEO and SEM",
+        "Analyze marketing metrics",
+        "Create marketing content"
+      ],
+      "qualifications": [
+        "Bachelor's in Marketing or related field",
+        "1-2 years digital marketing experience",
+        "Google Analytics certified",
+        "E-commerce experience preferred"
+      ]
+    },
+    {
+      "id": "job_017",
+      "title": "Cloud Solutions Architect",
+      "company": "PLDT Enterprise",
+      "location": "Makati City, Metro Manila",
+      "type": "Full-time",
+      "salary": "₱90,000 - ₱130,000",
+      "salaryMin": 90000,
+      "salaryMax": 130000,
+      "matchScore": 0,
+      "requiredSkills": ["AWS", "Cloud Architecture", "Networking", "Security"],
+      "preferredSkills": ["Azure", "Google Cloud", "Terraform", "Kubernetes"],
+      "description": "Design and implement cloud solutions for enterprise clients.",
+      "postedDate": "2026-01-09",
+      "benefits": ["HMO with dependents", "Car plan", "Stock options", "Certification budget"],
+      "applicationDeadline": "2026-03-01",
+      "remote": false,
+      "experienceLevel": "Senior Level",
+      "responsibilities": [
+        "Design cloud architectures",
+        "Lead migration projects",
+        "Provide technical guidance",
+        "Ensure security and compliance"
+      ],
+      "qualifications": [
+        "5+ years cloud experience",
+        "AWS/Azure certifications",
+        "Enterprise architecture experience",
+        "Strong communication skills"
+      ]
+    },
+    {
+      "id": "job_018",
+      "title": "iOS Developer",
+      "company": "Coins.ph",
+      "location": "Makati City, Metro Manila",
+      "type": "Full-time",
+      "salary": "₱60,000 - ₱85,000",
+      "salaryMin": 60000,
+      "salaryMax": 85000,
+      "matchScore": 0,
+      "requiredSkills": ["Swift", "iOS Development", "Xcode", "UIKit"],
+      "preferredSkills": ["SwiftUI", "Core Data", "RESTful APIs", "Git"],
+      "description": "Build and maintain Coins.ph iOS app for cryptocurrency trading.",
+      "postedDate": "2026-01-08",
+      "benefits": ["HMO", "Crypto allowance", "MacBook Pro", "Remote work"],
+      "applicationDeadline": "2026-02-20",
+      "remote": true,
+      "experienceLevel": "Mid Level",
+      "responsibilities": [
+        "Develop iOS app features",
+        "Implement security measures",
+        "Optimize app performance",
+        "Work with backend team"
+      ],
+      "qualifications": [
+        "3+ years iOS development",
+        "Strong Swift skills",
+        "Published apps on App Store",
+        "Understanding of fintech"
+      ]
+    },
+    {
+      "id": "job_019",
+      "title": "Business Intelligence Analyst",
+      "company": "Jollibee Foods Corporation",
+      "location": "Pasig City, Metro Manila",
+      "type": "Full-time",
+      "salary": "₱50,000 - ₱70,000",
+      "salaryMin": 50000,
+      "salaryMax": 70000,
+      "matchScore": 0,
+      "requiredSkills": ["Power BI", "SQL", "Data Analysis", "Excel", "Business Intelligence"],
+      "preferredSkills": ["Tableau", "Python", "Data Warehousing", "DAX"],
+      "description": "Provide data insights to support business decisions across Jollibee brands.",
+      "postedDate": "2026-01-07",
+      "benefits": ["HMO", "Meal allowance", "Performance bonus", "Free food"],
+      "applicationDeadline": "2026-02-15",
+      "remote": false,
+      "experienceLevel": "Mid Level",
+      "responsibilities": [
+        "Create BI dashboards",
+        "Analyze sales and operations data",
+        "Generate business reports",
+        "Support strategic planning"
+      ],
+      "qualifications": [
+        "Bachelor's in IT, Statistics, or Business",
+        "3+ years BI experience",
+        "Strong Power BI and SQL",
+        "Retail/restaurant industry experience"
+      ]
+    },
+    {
+      "id": "job_020",
+      "title": "Python Developer",
+      "company": "Angkas",
+      "location": "Bonifacio Global City, Taguig",
+      "type": "Full-time",
+      "salary": "₱45,000 - ₱65,000",
+      "salaryMin": 45000,
+      "salaryMax": 65000,
+      "matchScore": 0,
+      "requiredSkills": ["Python", "Django", "PostgreSQL", "REST API"],
+      "preferredSkills": ["FastAPI", "Docker", "Redis", "Celery"],
+      "description": "Develop backend systems for Angkas ride-hailing platform.",
+      "postedDate": "2026-01-09",
+      "benefits": ["HMO", "Free rides", "Flexible hours", "Learning budget"],
+      "applicationDeadline": "2026-02-25",
+      "remote": true,
+      "experienceLevel": "Mid Level",
+      "responsibilities": [
+        "Build backend APIs",
+        "Optimize database queries",
+        "Implement new features",
+        "Ensure system reliability"
+      ],
+      "qualifications": [
+        "2+ years Python development",
+        "Strong Django experience",
+        "Database optimization skills",
+        "Understanding of microservices"
+      ]
+    }
+  ]
+}

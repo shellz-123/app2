@@ -1,0 +1,628 @@
+{
+  "courses": [
+    {
+      "id": "course_001",
+      "title": "CS50's Introduction to Computer Science",
+      "description": "Harvard's legendary computer science course. Learn computational thinking, algorithms, data structures, and programming fundamentals.",
+      "category": "Programming",
+      "level": "Beginner",
+      "duration": 12,
+      "rating": 4.9,
+      "enrolled": 4200000,
+      "skills": ["Python", "C", "SQL", "HTML", "CSS", "JavaScript"],
+      "provider": "Harvard University (edX)",
+      "instructor": "David J. Malan",
+      "completionCertificate": true,
+      "access": "Free Audit (Certificate ₱3,500)",
+      "language": "English",
+      "estimatedHours": 10,
+      "prerequisites": "None - absolute beginner friendly",
+      "url": "https://www.edx.org/course/cs50s-introduction-to-computer-science",
+      "modules": [
+        {
+          "id": "mod_001_1",
+          "title": "Week 0: Scratch",
+          "duration": 2,
+          "completed": false,
+          "lessons": [
+            { "id": "les_001_1_1", "title": "Computational Thinking", "duration": 30, "type": "video", "completed": false },
+            { "id": "les_001_1_2", "title": "Scratch Programming", "duration": 60, "type": "video", "completed": false },
+            { "id": "les_001_1_3", "title": "Problem Set 0", "duration": 90, "type": "project", "completed": false }
+          ]
+        },
+        {
+          "id": "mod_001_2",
+          "title": "Week 1: C",
+          "duration": 3,
+          "completed": false,
+          "lessons": [
+            { "id": "les_001_2_1", "title": "Introduction to C", "duration": 45, "type": "video", "completed": false },
+            { "id": "les_001_2_2", "title": "Data Types", "duration": 40, "type": "video", "completed": false },
+            { "id": "les_001_2_3", "title": "Problem Set 1", "duration": 120, "type": "project", "completed": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course_002",
+      "title": "Responsive Web Design",
+      "description": "Learn HTML, CSS, responsive design, flexbox, CSS Grid, and accessibility. Build 5 real projects to earn your certification.",
+      "category": "Web Development",
+      "level": "Beginner",
+      "duration": 12,
+      "rating": 4.8,
+      "enrolled": 2500000,
+      "skills": ["HTML", "CSS", "Responsive Design", "Flexbox", "CSS Grid"],
+      "provider": "freeCodeCamp",
+      "instructor": "freeCodeCamp Team",
+      "completionCertificate": true,
+      "access": "100% Free Forever",
+      "language": "English",
+      "estimatedHours": 8,
+      "prerequisites": "None",
+      "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/",
+      "modules": [
+        {
+          "id": "mod_002_1",
+          "title": "Learn HTML by Building a Cat Photo App",
+          "duration": 1,
+          "completed": false,
+          "lessons": [
+            { "id": "les_002_1_1", "title": "HTML Basics", "duration": 120, "type": "interactive", "completed": false }
+          ]
+        },
+        {
+          "id": "mod_002_2",
+          "title": "Learn CSS by Building a Cafe Menu",
+          "duration": 2,
+          "completed": false,
+          "lessons": [
+            { "id": "les_002_2_1", "title": "CSS Fundamentals", "duration": 180, "type": "interactive", "completed": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course_003",
+      "title": "JavaScript Algorithms and Data Structures",
+      "description": "Master JavaScript fundamentals, ES6, regex, debugging, data structures, algorithms, OOP, and functional programming.",
+      "category": "Programming",
+      "level": "Beginner",
+      "duration": 12,
+      "rating": 4.7,
+      "enrolled": 1800000,
+      "skills": ["JavaScript", "ES6", "Algorithms", "Data Structures", "OOP"],
+      "provider": "freeCodeCamp",
+      "instructor": "freeCodeCamp Team",
+      "completionCertificate": true,
+      "access": "100% Free Forever",
+      "language": "English",
+      "estimatedHours": 10,
+      "prerequisites": "Basic HTML/CSS recommended",
+      "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/",
+      "modules": [
+        {
+          "id": "mod_003_1",
+          "title": "Basic JavaScript",
+          "duration": 4,
+          "completed": false,
+          "lessons": [
+            { "id": "les_003_1_1", "title": "Variables and Data Types", "duration": 120, "type": "interactive", "completed": false },
+            { "id": "les_003_1_2", "title": "Functions", "duration": 150, "type": "interactive", "completed": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course_004",
+      "title": "Python for Data Science, AI & Development",
+      "description": "IBM's comprehensive Python course covering basics, data structures, libraries like Pandas and NumPy, APIs, and web scraping.",
+      "category": "Data Science",
+      "level": "Beginner",
+      "duration": 5,
+      "rating": 4.6,
+      "enrolled": 850000,
+      "skills": ["Python", "Pandas", "NumPy", "Data Analysis", "APIs"],
+      "provider": "IBM (Coursera)",
+      "instructor": "IBM Skills Network Team",
+      "completionCertificate": true,
+      "access": "Free Audit (Certificate ₱4,200)",
+      "language": "English",
+      "estimatedHours": 8,
+      "prerequisites": "None",
+      "url": "https://www.coursera.org/learn/python-for-applied-data-science-ai",
+      "modules": [
+        {
+          "id": "mod_004_1",
+          "title": "Python Basics",
+          "duration": 1,
+          "completed": false,
+          "lessons": [
+            { "id": "les_004_1_1", "title": "Introduction to Python", "duration": 45, "type": "video", "completed": false },
+            { "id": "les_004_1_2", "title": "Python Data Types", "duration": 60, "type": "video", "completed": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course_005",
+      "title": "Front-End Web Development with React",
+      "description": "Learn React, components, state management, hooks, and build modern single-page applications.",
+      "category": "Web Development",
+      "level": "Intermediate",
+      "duration": 4,
+      "rating": 4.7,
+      "enrolled": 620000,
+      "skills": ["React", "JavaScript", "JSX", "Hooks", "Component Design"],
+      "provider": "University of Hong Kong (Coursera)",
+      "instructor": "Jogesh K. Muppala",
+      "completionCertificate": true,
+      "access": "Free Audit (Certificate ₱4,500)",
+      "language": "English",
+      "estimatedHours": 6,
+      "prerequisites": "HTML, CSS, JavaScript basics",
+      "url": "https://www.coursera.org/learn/front-end-react",
+      "modules": [
+        {
+          "id": "mod_005_1",
+          "title": "Introduction to React",
+          "duration": 1,
+          "completed": false,
+          "lessons": [
+            { "id": "les_005_1_1", "title": "React Basics", "duration": 50, "type": "video", "completed": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course_006",
+      "title": "Google Digital Marketing & E-commerce",
+      "description": "Learn digital marketing fundamentals, SEO, SEM, social media marketing, email marketing, and analytics.",
+      "category": "Digital Marketing",
+      "level": "Beginner",
+      "duration": 6,
+      "rating": 4.8,
+      "enrolled": 1200000,
+      "skills": ["Digital Marketing", "SEO", "Google Analytics", "Social Media Marketing", "Email Marketing"],
+      "provider": "Google (Coursera)",
+      "instructor": "Google Career Certificates",
+      "completionCertificate": true,
+      "access": "Free Audit (Certificate ₱4,000)",
+      "language": "English",
+      "estimatedHours": 7,
+      "prerequisites": "None",
+      "url": "https://www.coursera.org/professional-certificates/google-digital-marketing-ecommerce",
+      "modules": [
+        {
+          "id": "mod_006_1",
+          "title": "Foundations of Digital Marketing",
+          "duration": 2,
+          "completed": false,
+          "lessons": [
+            { "id": "les_006_1_1", "title": "Digital Marketing Basics", "duration": 60, "type": "video", "completed": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course_007",
+      "title": "Introduction to Cybersecurity",
+      "description": "Cisco's foundational cybersecurity course covering threats, attacks, security principles, and career paths.",
+      "category": "Cybersecurity",
+      "level": "Beginner",
+      "duration": 6,
+      "rating": 4.6,
+      "enrolled": 450000,
+      "skills": ["Cybersecurity", "Network Security", "Risk Assessment", "Security Fundamentals"],
+      "provider": "Cisco Networking Academy",
+      "instructor": "Cisco Training Team",
+      "completionCertificate": true,
+      "access": "100% Free Forever",
+      "language": "English",
+      "estimatedHours": 4,
+      "prerequisites": "None",
+      "url": "https://www.netacad.com/courses/cybersecurity/introduction-cybersecurity",
+      "modules": [
+        {
+          "id": "mod_007_1",
+          "title": "Cybersecurity Fundamentals",
+          "duration": 2,
+          "completed": false,
+          "lessons": [
+            { "id": "les_007_1_1", "title": "Introduction to Cyber Threats", "duration": 90, "type": "video", "completed": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course_008",
+      "title": "SQL for Data Science",
+      "description": "Learn SQL fundamentals, data manipulation, joins, subqueries, and how to analyze data using SQL.",
+      "category": "Data Science",
+      "level": "Beginner",
+      "duration": 4,
+      "rating": 4.6,
+      "enrolled": 780000,
+      "skills": ["SQL", "Database", "Data Analysis", "Queries"],
+      "provider": "University of California, Davis (Coursera)",
+      "instructor": "Sadie St. Lawrence",
+      "completionCertificate": true,
+      "access": "Free Audit (Certificate ₱4,200)",
+      "language": "English",
+      "estimatedHours": 5,
+      "prerequisites": "None",
+      "url": "https://www.coursera.org/learn/sql-for-data-science",
+      "modules": [
+        {
+          "id": "mod_008_1",
+          "title": "SQL Basics",
+          "duration": 1,
+          "completed": false,
+          "lessons": [
+            { "id": "les_008_1_1", "title": "Introduction to SQL", "duration": 45, "type": "video", "completed": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course_009",
+      "title": "Machine Learning with Python",
+      "description": "IBM's ML course covering regression, classification, clustering, and neural networks using Python and scikit-learn.",
+      "category": "Machine Learning",
+      "level": "Intermediate",
+      "duration": 6,
+      "rating": 4.7,
+      "enrolled": 680000,
+      "skills": ["Machine Learning", "Python", "Scikit-learn", "Classification", "Regression"],
+      "provider": "IBM (Coursera)",
+      "instructor": "IBM Skills Network Team",
+      "completionCertificate": true,
+      "access": "Free Audit (Certificate ₱4,500)",
+      "language": "English",
+      "estimatedHours": 7,
+      "prerequisites": "Python basics, statistics basics",
+      "url": "https://www.coursera.org/learn/machine-learning-with-python",
+      "modules": [
+        {
+          "id": "mod_009_1",
+          "title": "Introduction to Machine Learning",
+          "duration": 1,
+          "completed": false,
+          "lessons": [
+            { "id": "les_009_1_1", "title": "What is Machine Learning?", "duration": 50, "type": "video", "completed": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course_010",
+      "title": "Full Stack Web Development with MERN",
+      "description": "Build full-stack applications using MongoDB, Express, React, and Node.js.",
+      "category": "Web Development",
+      "level": "Advanced",
+      "duration": 8,
+      "rating": 4.8,
+      "enrolled": 420000,
+      "skills": ["MongoDB", "Express.js", "React", "Node.js", "REST API"],
+      "provider": "University of Helsinki (MOOC.fi)",
+      "instructor": "University of Helsinki",
+      "completionCertificate": true,
+      "access": "100% Free Forever",
+      "language": "English",
+      "estimatedHours": 12,
+      "prerequisites": "JavaScript, React basics",
+      "url": "https://fullstackopen.com/",
+      "modules": [
+        {
+          "id": "mod_010_1",
+          "title": "Node.js and Express",
+          "duration": 2,
+          "completed": false,
+          "lessons": [
+            { "id": "les_010_1_1", "title": "Node.js Basics", "duration": 90, "type": "reading", "completed": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course_011",
+      "title": "DICT Digital Jobs PH - Web Development",
+      "description": "Philippine government program teaching web development skills. FREE for qualified Filipino citizens.",
+      "category": "Web Development",
+      "level": "Beginner",
+      "duration": 12,
+      "rating": 4.5,
+      "enrolled": 15000,
+      "skills": ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
+      "provider": "DICT Philippines",
+      "instructor": "DICT Training Team",
+      "completionCertificate": true,
+      "access": "100% Free (Philippine Government)",
+      "language": "English/Filipino",
+      "estimatedHours": 6,
+      "prerequisites": "Philippine citizenship, basic computer skills",
+      "url": "https://dict.gov.ph/digital-jobs-ph/",
+      "modules": [
+        {
+          "id": "mod_011_1",
+          "title": "Web Development Fundamentals",
+          "duration": 4,
+          "completed": false,
+          "lessons": [
+            { "id": "les_011_1_1", "title": "HTML and CSS", "duration": 180, "type": "video", "completed": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course_012",
+      "title": "TESDA Computer System Servicing NC II",
+      "description": "National certification program for computer hardware troubleshooting and maintenance.",
+      "category": "IT Support",
+      "level": "Beginner",
+      "duration": 8,
+      "rating": 4.4,
+      "enrolled": 85000,
+      "skills": ["Hardware Troubleshooting", "Windows", "Networking", "Computer Maintenance"],
+      "provider": "TESDA",
+      "instructor": "TESDA Accredited Trainers",
+      "completionCertificate": true,
+      "access": "100% Free (Philippine Government)",
+      "language": "English/Filipino",
+      "estimatedHours": 8,
+      "prerequisites": "Philippine citizenship",
+      "url": "https://www.tesda.gov.ph/",
+      "modules": [
+        {
+          "id": "mod_012_1",
+          "title": "Computer Hardware",
+          "duration": 3,
+          "completed": false,
+          "lessons": [
+            { "id": "les_012_1_1", "title": "Hardware Components", "duration": 120, "type": "video", "completed": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course_013",
+      "title": "Data Science with Python - Great Learning",
+      "description": "Comprehensive data science course covering Python, statistics, visualization, and machine learning.",
+      "category": "Data Science",
+      "level": "Intermediate",
+      "duration": 10,
+      "rating": 4.6,
+      "enrolled": 320000,
+      "skills": ["Python", "Pandas", "NumPy", "Matplotlib", "Scikit-learn", "Statistics"],
+      "provider": "Great Learning",
+      "instructor": "Great Learning Faculty",
+      "completionCertificate": true,
+      "access": "100% Free Forever",
+      "language": "English",
+      "estimatedHours": 8,
+      "prerequisites": "Basic Python knowledge",
+      "url": "https://olympus.mygreatlearning.com/courses/11264",
+      "modules": [
+        {
+          "id": "mod_013_1",
+          "title": "Python for Data Science",
+          "duration": 3,
+          "completed": false,
+          "lessons": [
+            { "id": "les_013_1_1", "title": "NumPy and Pandas", "duration": 120, "type": "video", "completed": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course_014",
+      "title": "React Tutorial - Great Learning",
+      "description": "Learn React from scratch including components, props, state, hooks, and routing.",
+      "category": "Web Development",
+      "level": "Intermediate",
+      "duration": 6,
+      "rating": 4.5,
+      "enrolled": 180000,
+      "skills": ["React", "JavaScript", "JSX", "Hooks", "React Router"],
+      "provider": "Great Learning",
+      "instructor": "Great Learning Faculty",
+      "completionCertificate": true,
+      "access": "100% Free Forever",
+      "language": "English",
+      "estimatedHours": 5,
+      "prerequisites": "JavaScript basics",
+      "url": "https://olympus.mygreatlearning.com/courses/106320",
+      "modules": [
+        {
+          "id": "mod_014_1",
+          "title": "React Fundamentals",
+          "duration": 2,
+          "completed": false,
+          "lessons": [
+            { "id": "les_014_1_1", "title": "Components and Props", "duration": 90, "type": "video", "completed": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course_015",
+      "title": "Android App Development for Beginners",
+      "description": "Build Android apps using Java and Android Studio.",
+      "category": "Mobile Development",
+      "level": "Beginner",
+      "duration": 8,
+      "rating": 4.5,
+      "enrolled": 280000,
+      "skills": ["Android", "Java", "Android Studio", "Mobile Development"],
+      "provider": "Google (Udacity)",
+      "instructor": "Google Developers",
+      "completionCertificate": true,
+      "access": "100% Free Forever",
+      "language": "English",
+      "estimatedHours": 6,
+      "prerequisites": "Basic programming knowledge",
+      "url": "https://www.udacity.com/course/android-basics-nanodegree-by-google--nd803",
+      "modules": [
+        {
+          "id": "mod_015_1",
+          "title": "Android Basics",
+          "duration": 2,
+          "completed": false,
+          "lessons": [
+            { "id": "les_015_1_1", "title": "Android Studio Setup", "duration": 60, "type": "video", "completed": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course_016",
+      "title": "Git and GitHub Essentials",
+      "description": "Master version control with Git and collaboration on GitHub.",
+      "category": "Developer Tools",
+      "level": "Beginner",
+      "duration": 3,
+      "rating": 4.7,
+      "enrolled": 520000,
+      "skills": ["Git", "GitHub", "Version Control", "Collaboration"],
+      "provider": "GitHub",
+      "instructor": "GitHub Training Team",
+      "completionCertificate": true,
+      "access": "100% Free Forever",
+      "language": "English",
+      "estimatedHours": 4,
+      "prerequisites": "None",
+      "url": "https://lab.github.com/",
+      "modules": [
+        {
+          "id": "mod_016_1",
+          "title": "Git Basics",
+          "duration": 1,
+          "completed": false,
+          "lessons": [
+            { "id": "les_016_1_1", "title": "Introduction to Git", "duration": 45, "type": "interactive", "completed": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course_017",
+      "title": "Introduction to Cloud Computing",
+      "description": "Learn cloud computing fundamentals including IaaS, PaaS, SaaS, and major cloud providers.",
+      "category": "Cloud Computing",
+      "level": "Beginner",
+      "duration": 4,
+      "rating": 4.5,
+      "enrolled": 340000,
+      "skills": ["Cloud Computing", "AWS", "Azure", "Cloud Architecture"],
+      "provider": "IBM (Coursera)",
+      "instructor": "IBM Cloud Team",
+      "completionCertificate": true,
+      "access": "Free Audit (Certificate ₱4,000)",
+      "language": "English",
+      "estimatedHours": 5,
+      "prerequisites": "None",
+      "url": "https://www.coursera.org/learn/introduction-to-cloud",
+      "modules": [
+        {
+          "id": "mod_017_1",
+          "title": "Cloud Fundamentals",
+          "duration": 1,
+          "completed": false,
+          "lessons": [
+            { "id": "les_017_1_1", "title": "What is Cloud Computing?", "duration": 40, "type": "video", "completed": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course_018",
+      "title": "UI/UX Design Fundamentals",
+      "description": "Learn user interface and user experience design principles, wireframing, and prototyping.",
+      "category": "Design",
+      "level": "Beginner",
+      "duration": 6,
+      "rating": 4.7,
+      "enrolled": 290000,
+      "skills": ["UI Design", "UX Design", "Figma", "Wireframing", "Prototyping"],
+      "provider": "Google (Coursera)",
+      "instructor": "Google UX Team",
+      "completionCertificate": true,
+      "access": "Free Audit (Certificate ₱4,500)",
+      "language": "English",
+      "estimatedHours": 7,
+      "prerequisites": "None",
+      "url": "https://www.coursera.org/professional-certificates/google-ux-design",
+      "modules": [
+        {
+          "id": "mod_018_1",
+          "title": "Foundations of UX Design",
+          "duration": 2,
+          "completed": false,
+          "lessons": [
+            { "id": "les_018_1_1", "title": "Introduction to UX", "duration": 60, "type": "video", "completed": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course_019",
+      "title": "Docker for Beginners",
+      "description": "Learn containerization with Docker, Docker Compose, and container orchestration basics.",
+      "category": "DevOps",
+      "level": "Intermediate",
+      "duration": 4,
+      "rating": 4.6,
+      "enrolled": 240000,
+      "skills": ["Docker", "Containers", "DevOps", "Deployment"],
+      "provider": "Docker",
+      "instructor": "Docker Team",
+      "completionCertificate": true,
+      "access": "100% Free Forever",
+      "language": "English",
+      "estimatedHours": 5,
+      "prerequisites": "Basic Linux command line",
+      "url": "https://www.docker.com/101-tutorial/",
+      "modules": [
+        {
+          "id": "mod_019_1",
+          "title": "Docker Basics",
+          "duration": 1,
+          "completed": false,
+          "lessons": [
+            { "id": "les_019_1_1", "title": "What is Docker?", "duration": 45, "type": "video", "completed": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course_020",
+      "title": "Python for Everybody",
+      "description": "University of Michigan's popular Python course covering basics, data structures, databases, and web scraping.",
+      "category": "Programming",
+      "level": "Beginner",
+      "duration": 8,
+      "rating": 4.8,
+      "enrolled": 3200000,
+      "skills": ["Python", "SQL", "Web Scraping", "APIs", "Data Structures"],
+      "provider": "University of Michigan (Coursera)",
+      "instructor": "Charles Severance",
+      "completionCertificate": true,
+      "access": "Free Audit (Certificate ₱4,000)",
+      "language": "English",
+      "estimatedHours": 6,
+      "prerequisites": "None",
+      "url": "https://www.coursera.org/specializations/python",
+      "modules": [
+        {
+          "id": "mod_020_1",
+          "title": "Getting Started with Python",
+          "duration": 2,
+          "completed": false,
+          "lessons": [
+            { "id": "les_020_1_1", "title": "Python Basics", "duration": 90, "type": "video", "completed": false }
+          ]
+        }
+      ]
+    }
+  ]
+}
